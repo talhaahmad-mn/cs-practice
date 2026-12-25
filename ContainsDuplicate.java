@@ -10,12 +10,6 @@ import java.util.*;
  *   [1, 2, 3, 1]                    -> true   (1 appears twice)
  *   [1, 2, 3, 4]                    -> false
  *   [1, 1, 1, 3, 3, 4, 3, 2, 4, 2]  -> true
- *
- * Goal: O(n) using a HashSet.
- *
- * Hint: walk through the array once. For each number, ask:
- * "Have I seen this before?" If yes -> ? If no -> ?
- * (Same shape as Two Sum: check first, then remember.)
  */
 public class ContainsDuplicate {
 

@@ -14,13 +14,6 @@ import java.util.*;
  *   s = "aab",     t = "abb"      -> false   (same letters, different counts)
  *
  * Only lowercase letters a-z.
- * Goal: O(n) using a HashMap.
- *
- * Think first:
- *   - Quick check: if the lengths are different, can they be anagrams?
- *   - Count the letters of s (like your word counter).
- *   - Then how do you use t to check the counts match?
- *     (Idea: subtract for each letter in t. What should every count be at the end?)
  */
 public class ValidAnagram {
 
